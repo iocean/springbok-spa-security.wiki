@@ -24,6 +24,3 @@ $ gulp clean # nettoie le répertoire dist
 $ gulp lint # ESLint tous les fichiers JavaScript
 $ gulp unit # lance les tests unitaires
 ```
-
-# Guides
-* [Configuration](configuration)
